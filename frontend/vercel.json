@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "https://roster-system-21x2.onrender.com/api/$1" }
+  ]
+}
